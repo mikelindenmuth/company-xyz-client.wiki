@@ -1,6 +1,6 @@
 ## Requirements
 -   Create a client library that can connect to companyxyz.com’s REST API
--   Library must be compatible with netstandard2.1 or netcoreapp3.1
+-   Library must be compatible with net6.0+
 -   The base URL for the API changes for each of their different environments (eg https://stage.api.companyxyz.com and https://api.companyxyz.com)
 -   Each endpoint has the typical `GET`, `POST`, `PUT` and `DELETE` methods
 -   The path for each endpoint is /[object-name]
